@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Widget08
-- 👀 I’m interested in front-end development, low-code, emerging tech and innovation
-- 🌱 I’m currently learning react native, AWS and bubble.io
+- 👀 I’m interested in product management, front-end development, coding agents, emerging tech and innovation
+- 🌱 I’m currently learning spec driven development, go-to-market
 - 💞️ I’m looking to collaborate on web and mobile projects to learn new skills
 - 📫 How to reach me ...slide into my DMs!
 
